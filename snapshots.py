@@ -26,7 +26,7 @@ def render(xy, time, destination, order=slice(None), rods=None, width=2400):
     half_span = np.ptp(bounds, axis=0) * .53
     centre = (bounds.max(axis=0) + bounds.min(axis=0)) / 2
     height = round(width * half_span[1] / half_span[0])
-    fig = Figure(figsize=(width / 240, height / 240), dpi=240, facecolor="white")
+    fig = Figure(figsize=(width / 240, height / 240), dpi=240, facecolor="black")
     canvas = FigureCanvasAgg(fig)
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_axis_off()
@@ -40,7 +40,7 @@ def render(xy, time, destination, order=slice(None), rods=None, width=2400):
     if rods is not None:
         ax.plot(*rods.T, color="#37343c", lw=1.3, zorder=3)
         ax.scatter(*rods.T, s=[12, 24, 30], c=["#504953", "#47404b", "#a6741a"],
-                   edgecolors="white", linewidths=.65, zorder=4)
+                   edgecolors="black", linewidths=.65, zorder=4)
     canvas.print_png(destination)
 
 
