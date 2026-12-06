@@ -1,0 +1,5 @@
+/chaos
+/chaos.exe
+/output/
+*.obj
+__pycache__/
