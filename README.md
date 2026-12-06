@@ -128,3 +128,5 @@ py -m pip install numpy matplotlib
 py visualize.py
 py snapshots.py
 ```
+
+p.s built locally in nov 2025
