@@ -1,6 +1,6 @@
 # Chaotic Dynamical Systems Engine
 
-A C++17 project for simulating nonlinear motion and measuring how nearby trajectories diverge.
+A C++ project for simulating nonlinear motion and measuring how nearby trajectories diverge.
 
 <p align="center"><img src="figures/lorenz.png" width="580" alt="Two lobes of the Lorenz attractor traced in violet and gold"></p>
 
@@ -28,7 +28,7 @@ python3 -m pip install numpy matplotlib
 make snapshots
 ```
 
-The simulation writes CSV files to `output/`. The three white-background figures are rendered to `output/snapshots/`. To run the diagnostics and plot their results:
+The simulation writes CSV files to `output/`. The three black-background figures are rendered to `output/snapshots/`. To run the diagnostics and plot their results:
 
 ```sh
 ./chaos all
